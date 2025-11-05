@@ -1,0 +1,22 @@
+.pai-component {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 500px;
+
+  .valores-recebidos {
+    width: 100%;
+    padding: 1rem;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+
+    h3 {
+      margin-top: 0;
+    }
+  }
+}

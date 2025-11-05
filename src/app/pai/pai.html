@@ -1,0 +1,15 @@
+<div class="pai-component">
+    <h2>Componente Pai</h2>
+    
+    <app-filho 
+      [dadoRecebido]="dadoParaFilho"
+      (dadoEnviado)="receberDado($event)">
+    </app-filho>
+
+    <div class="valores-recebidos">
+      <h3>Valores recebidos do filho:</h3>
+      @for (valor of valoresRecebidos; track valor) {
+        <p>{{ valor }}</p>
+      }
+    </div>
+  </div>
